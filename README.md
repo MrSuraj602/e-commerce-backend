@@ -4,6 +4,10 @@ A secure and scalable **RESTful e-commerce backend** built with **Java 21 and Sp
 
 ---
 
+## ER-Diagram
+<img width="2352" height="2109" alt="ecommerce_er_diagram" src="https://github.com/user-attachments/assets/c15fb4a5-c16b-4935-bc90-cc6d0eafb146" />
+
+
 ## 🚀 Features
 
 ### 🔐 Authentication & Authorization
@@ -62,7 +66,7 @@ CANCELLED
 * Payment status management
 * Order/payment status synchronization
 
-### ⭐ Ratings & Reviews
+### ⭐ Ratings & Reviews --> this is not implemented yet
 
 * Product ratings
 * Product reviews
